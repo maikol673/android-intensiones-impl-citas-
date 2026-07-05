@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Intenciones Implícitas"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="24dp"
+            android:textColor="@android:color/black" />
+
+        <Button
+            android:id="@+id/btnLlamar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Llamar"
+            android:drawableStart="@android:drawable/ic_menu_call"
+            android:drawablePadding="16dp"
+            android:padding="16dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnEnviarCorreo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enviar Correo"
+            android:drawableStart="@android:drawable/ic_menu_send"
+            android:drawablePadding="16dp"
+            android:padding="16dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnAbrirMaps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Abrir Maps"
+            android:drawableStart="@android:drawable/ic_menu_mapmode"
+            android:drawablePadding="16dp"
+            android:padding="16dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCompartirTexto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Compartir Texto"
+            android:drawableStart="@android:drawable/ic_menu_share"
+            android:drawablePadding="16dp"
+            android:padding="16dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnAbrirWeb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Abrir Web"
+            android:drawableStart="@android:drawable/ic_menu_info_details"
+            android:drawablePadding="16dp"
+            android:padding="16dp"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>

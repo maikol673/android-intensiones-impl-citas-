@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. CON ACTIONBAR -->
+    <style name="Base.Theme.AndroidintencionesImplicitas" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.AndroidintencionesImplicitas" parent="Base.Theme.AndroidintencionesImplicitas" />
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/app/ejercicio1" />
+            <option value="$PROJECT_DIR$/app/ejercicio10" />
+            <option value="$PROJECT_DIR$/app/ejercicio11" />
+            <option value="$PROJECT_DIR$/app/ejercicio12" />
+            <option value="$PROJECT_DIR$/app/ejercicio2" />
+            <option value="$PROJECT_DIR$/app/ejercicio3" />
+            <option value="$PROJECT_DIR$/app/ejercicio4" />
+            <option value="$PROJECT_DIR$/app/ejercicio5" />
+            <option value="$PROJECT_DIR$/app/ejercicio6" />
+            <option value="$PROJECT_DIR$/app/ejercicio7" />
+            <option value="$PROJECT_DIR$/app/ejercicio8" />
+            <option value="$PROJECT_DIR$/app/ejercicio9" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

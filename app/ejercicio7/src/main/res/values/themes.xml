@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. CON ACTIONBAR -->
+    <style name="Base.Theme.Ejercicio7Notas" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.Ejercicio7Notas" parent="Base.Theme.Ejercicio7Notas" />
+</resources>
